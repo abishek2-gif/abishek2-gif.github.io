@@ -1,0 +1,124 @@
+/* Keep the eyes and the portrait in the same coordinate system at every size. */
+.figure{position:absolute;inset:0;transform-origin:50% 83%;pointer-events:none}
+.eyes{position:absolute;left:calc(376 / 1122 * 100%);top:calc(370 / 1402 * 100%);width:calc(369 / 1122 * 100%);height:calc(112 / 1402 * 100%);pointer-events:none}
+
+.heart,.invite,.shine,.rays{pointer-events:none}
+.heart,.invite{position:absolute;filter:drop-shadow(0 3px 1px #14180f26);z-index:1}
+.heart{width:9.8%;height:auto;left:82%;top:46%;overflow:visible;transform:rotate(14deg)}
+.heart .cutout{stroke:#fffef8;stroke-width:14;fill:#fffef8}
+.invite{display:flex;align-items:center;justify-content:end;gap:.46em;right:88%;bottom:4%;padding:.35em;pointer-events:auto;color:#fffef5;font:700 clamp(1.55rem,3.7svh,2.95rem)/1 Caveat,cursive;transform:rotate(-9deg);white-space:nowrap}
+.chat{width:2.1em;height:auto;overflow:visible;transition:transform .25s cubic-bezier(.4,.12,.25,1.65)}
+.invite span{text-shadow:0 2px 3px #10241f55}
+.greet:focus-visible .chat,.greet:active .chat{transform:scale(1.14) rotate(10deg)}
+@media (hover:hover){.greet:hover .chat{transform:scale(1.14) rotate(10deg)}}
+.motion{position:absolute;right:var(--edge);bottom:clamp(1rem,3.2vh,3rem);z-index:3;display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;background:#20251ee0;color:#fffef5;border:1px solid #fffef547;transition:transform .22s,background .22s}
+.motion:hover{transform:scale(1.07);background:#191e18}
+.motion:active{transform:scale(.96)}
+.motion svg{width:1.21rem;height:1.21rem;fill:currentColor;stroke:none}
+.motion .play,.still .motion .pause{display:none}
+.still .motion .play{display:block}
+
+/* The stickers tuck into the space on either side of the neck on narrow screens. */
+@media(max-aspect-ratio:13/10),(max-width:900px){
+ .invite span{display:none}
+ .invite{bottom:3%;right:86%;font-size:clamp(1.38rem,4vw,2.2rem)}
+ .heart{left:81%;top:48%}
+}
+@media(max-aspect-ratio:1/1),(max-width:620px){
+ .invite{right:84%;bottom:1.6%;font-size:clamp(1.38rem,6.45vw,2.2rem);justify-content:center}
+ .invite span{display:inline;position:absolute;top:88%;font-size:.86em}
+ .heart{width:9.2%;left:77.5%;top:47%}
+ .motion{right:1rem;bottom:1.95rem;background:#1b211b85}
+}
+
+
+@keyframes hoverPortrait{
+ 0%,100%{translate:0 0;rotate:0deg}
+ 46%{translate:0 .85%;rotate:-.65deg}
+ 75%{rotate:.28deg}
+}
+@keyframes chatter{
+ 0%,40%,100%{transform:translateY(0)}
+ 18%{transform:translateY(-10px)}
+}
+@keyframes drift{
+ 0%,100%{translate:0 3%;rotate:-3deg}
+ 50%{translate:0 -10%;rotate:4deg}
+}
+@keyframes beat{
+ 0%,8%,19%,100%{scale:1}
+ 4%{scale:1.16}
+ 13%{scale:1.1}
+}
+@keyframes sparkle{
+ 0%,5%,100%{scale:.86;rotate:-9deg;opacity:.75}
+ 32%{scale:1.13;rotate:8deg;opacity:1}
+ 49%{scale:.96;rotate:2deg;opacity:1}
+ 63%{scale:1.04;rotate:4deg;opacity:1}
+}
+@keyframes rays{
+ 0%,12%,100%{stroke-dashoffset:1;opacity:0}
+ 20%,78%{stroke-dashoffset:0;opacity:1}
+ 90%{stroke-dashoffset:-1;opacity:0}
+}
+@keyframes underline{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;translate:0 1.2rem}}
+@keyframes pop{from{opacity:0;scale:.5}70%{scale:1.1}}
+@keyframes enterSample{from{opacity:0;translate:var(--slide,1rem) 0}}
+@keyframes readIn{from{stroke-dasharray:0 100}}
+@keyframes spark{0%,100%{rotate:0deg}30%{rotate:-18deg;scale:1.18}56%{rotate:9deg}78%{rotate:-4deg}}
+@media(prefers-reduced-motion:no-preference){
+ .live .figure{animation:hoverPortrait 5.6s ease-in-out infinite}
+ .live .invite{animation:drift 3.8s ease-in-out infinite}
+ .live .heart{animation:drift 4.35s -.8s ease-in-out infinite,beat 3.6s .76s ease-in-out infinite}
+ .live .shine{animation:sparkle 3.2s -.15s ease-in-out infinite}
+ .live .rays path{stroke-dasharray:1;animation:rays 3.6s ease-in-out infinite}
+ .live .rays path:nth-child(2){animation-delay:.1s}
+ .live .rays path:nth-child(3){animation-delay:.2s}
+ .live :is(.chat,.bubble) circle{animation:chatter 1.85s infinite}
+ .live :is(.chat,.bubble) circle:nth-child(2){animation-delay:.13s}
+ .live :is(.chat,.bubble) circle:nth-child(3){animation-delay:.26s}
+ .enter .portrait{animation:portraitEntry .76s cubic-bezier(.2,.86,.25,1.08) backwards}
+ .enter .intro h1,.enter .intro p,.enter .experience-link{animation:rise .6s cubic-bezier(.18,.77,.2,1) .12s backwards}
+ .enter .intro p{animation-delay:.27s}
+ .enter .experience-link{animation-delay:.39s}
+ .enter .underline{animation:underline .62s ease-out .57s backwards}
+ .live .reveal{animation:rise .56s cubic-bezier(.21,.8,.29,1) var(--delay,0ms) backwards}
+ .live .decal.reveal{animation-name:pop}
+ .live .bolt.reveal{animation:pop .5s backwards,spark .75s .5s}
+ .live .switch:not([hidden]) .brief,.live .switch:not([hidden]) :is(.letter,.instrument){animation:enterSample .42s cubic-bezier(.21,.83,.25,1) backwards}
+ .live .switch:not([hidden]) :is(.letter,.instrument){animation-delay:.055s}
+ .live .switch #arc{animation:readIn .63s .12s cubic-bezier(.2,.78,.34,1) backwards}
+ .live .switch:focus-within #arc{animation:none}
+ .live .tabs{position:relative}
+ .live .tabs button{border-color:transparent}
+ .live .tabs:after{content:'';position:absolute;bottom:-1px;left:0;height:2px;pointer-events:none;background:var(--mint);width:var(--tab-width,0);transform:translateX(var(--tab-left,0));transition:width .33s,transform .4s cubic-bezier(.19,.82,.26,1)}
+ .live .open nav a{animation:rise .27s backwards}
+ .live nav a:nth-child(2){animation-delay:.03s}
+ .live nav a:nth-child(3){animation-delay:.06s}
+ .live nav a:nth-child(4){animation-delay:.09s}
+ .live nav a:nth-child(5){animation-delay:.12s}
+ .live nav a:nth-child(6){animation-delay:.15s}
+ .away,.away *,.away *:after{animation-play-state:paused!important}
+}
+@keyframes portraitEntry{from{opacity:0;translate:0 6%;rotate:3deg}}
+.still{scroll-behavior:auto}
+.still *,.still *:after,.still *:before{animation:none!important;transition:none!important}
+.still .fleck{display:none}
+@media(prefers-reduced-motion:reduce){.motion{display:none}}
+
+/* Both frames share the figure's coordinate system and follow its movement. */
+.glasses{position:absolute;inset:0;transform-origin:50% 30%;pointer-events:none}
+.glasses svg{width:100%;height:100%;display:block;stroke:none;filter:drop-shadow(0 3px 2px #30160b60)}
+[data-look=shades] .clear-pair,[data-look=round] .dark-pair,[data-look=none] .glasses{display:none}
+.switch-glasses{position:absolute;bottom:clamp(1rem,3.2vh,3rem);left:var(--edge);z-index:3;display:flex;align-items:center;justify-content:center;gap:.64rem;border:1px solid #fffef54a;border-radius:3rem;height:2.75rem;padding:0 1.12rem;background:#1b211b85;font-size:.91rem;color:var(--white);transition:background .2s,color .2s}
+.switch-glasses svg{width:1.7rem;height:auto;stroke-width:2}
+.switch-glasses:hover,.switch-glasses:focus-visible{background:var(--mint);color:var(--black)}
+.glasses-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-aspect-ratio:1/1),(max-width:620px){
+ .switch-glasses{bottom:1.95rem;left:1rem;width:2.75rem;padding:0}
+ .switch-glasses span{display:none}
+}
+@media(max-width:350px){.switch-glasses{left:.55rem}.motion{right:.55rem}}
+.live [data-look=shades] .glint{animation:reflection 6s ease-in-out infinite}
+@keyframes reflection{0%,12%{transform:translateX(-80px)}38%,100%{transform:translateX(560px)}}

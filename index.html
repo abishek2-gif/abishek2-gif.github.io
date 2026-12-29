@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Theekshana Abishek in Aluthgama, Sri Lanka. Sales, retail operations and client support experience, including company registration and bookkeeping at Simplebooks. Explore my Arduino projects.">
+<meta name="theme-color" content="#181d17">
+<title>Theekshana Abishek — Professional Portfolio</title>
+<link rel="icon" href="assets/ta.svg">
+<link rel="preload" href="assets/abishek.webp" as="image">
+<link rel="preload" href="assets/DMSans_400Regular.ttf" as="font" crossorigin>
+<link rel="preload" href="assets/Caveat_700Bold.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+<script defer src="main.js"></script>
+<script defer src="motion.js"></script>
+<script defer src="assets/three.min.js"></script>
+<script defer src="arm.js"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
+ <symbol id="in" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5 9.35h3V19H5zM6.5 4.6a1.73 1.73 0 1 0 0 3.46 1.73 1.73 0 1 0 0-3.46ZM10 9.35V19h3v-4.8c0-1.4.48-2.4 1.84-2.4 1.32 0 1.62 1.05 1.62 2.4V19h3V13.6c0-3.09-1.25-4.5-3.58-4.5a3.32 3.32 0 0 0-3 1.65v-1.4z"/></symbol>
+ <symbol id="email" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+</svg>
+<a class="skip" href="#experience">Skip to experience</a>
+<header>
+ <div class="top">
+  <a class="brand" href="#overview" aria-label="Theekshana Abishek, home">
+    <i class="headshot"><img width="1534" height="1536" src="assets/theekshana-abishek.webp" alt=""></i>
+    <strong>Theekshana Abishek</strong>
+    <span>Aluthgama, Sri Lanka <time id="local" aria-label="Local time in Sri Lanka"></time></span>
+  </a>
+  <div class="controls">
+   <a href="https://lk.linkedin.com/in/theekshana-abishek-33ab72390" target="_blank" rel="noopener noreferrer" class="linkedin" aria-label="Theekshana on LinkedIn, opens in a new tab"><svg aria-hidden="true"><use href="#in"/></svg></a>
+   <button id="menu" type="button" aria-expanded="false" aria-label="Open menu" aria-controls="navigation"><span>Menu</span><i aria-hidden="true"></i></button>
+   <nav id="navigation" aria-label="Main navigation" hidden>
+    <a href="#overview" aria-current="location">About me</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Robotic arm</a>
+    <a href="#work">Work samples</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Get in touch</a>
+    <a class="download" href="assets/Theekshana-Abishek-Portfolio.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Download portfolio PDF</a>
+   </nav>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="overview" class="hero" aria-labelledby="name">
+  <div class="intro">
+   <h1 id="name">Hi, I’m <span>Abishek<svg class="underline" viewBox="0 0 360 22" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M5,17 Q127,-2 351,10 Q281,8 238,17"/></svg></span></h1>
+   <p>I help business owners register their companies at Simplebooks. Outside work, I’m learning German and building things with Arduino.</p>
+   <a class="pill primary experience-link" href="#experience">View experience</a>
+  </div>
+  <div class="portrait" data-look="shades">
+   <div class="figure">
+    <img class="character" width="1122" height="1402" fetchpriority="high" src="assets/abishek.webp" alt="A smiling 3D avatar with black curls and colourful stickers on his face">
+    <canvas class="eyes" aria-hidden="true" width="738" height="224"></canvas>
+    <div class="glasses" aria-hidden="true">
+     <svg viewBox="0 0 1122 1402" fill="none" stroke="none">
+      <defs>
+       <linearGradient id="acetate" x2=".2" y2="1">
+        <stop stop-color="#56515a"/><stop offset=".055" stop-color="#151419"/><stop offset=".47" stop-color="#050408"/><stop offset=".88" stop-color="#29242a"/><stop offset="1" stop-color="#080609"/>
+       </linearGradient>
+       <linearGradient id="smoke" x1="0" y1="0" x2=".16" y2="1">
+        <stop stop-color="#0e1119"/><stop offset=".31" stop-color="#202934"/><stop offset=".51" stop-color="#101720"/><stop offset="1" stop-color="#05060b"/>
+       </linearGradient>
+       <linearGradient id="glass" x2=".6" y2="1">
+        <stop stop-color="#cffcff" stop-opacity=".34"/><stop offset=".52" stop-color="#a1c1d3" stop-opacity=".03"/><stop offset="1" stop-color="#bbecff" stop-opacity=".13"/>
+       </linearGradient>
+       <linearGradient id="glare">
+        <stop stop-color="white" stop-opacity="0"/><stop offset=".72" stop-color="white" stop-opacity=".26"/><stop offset=".75" stop-color="white" stop-opacity=".04"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+       </linearGradient>
+       <path id="lens" d="M372 397C383 373 505 375 521 394C534 410 517 465 500 476C481 489 412 490 394 475C379 463 365 413 372 397Z"/>
+       <clipPath id="lenses"><use href="#lens"/><use href="#lens" transform="translate(1122 0) scale(-1 1)"/></clipPath>
+       <g id="rim">
+        <path d="M338 375Q423 351 525 374L565 382V402Q549 401 545 419C533 472 524 501 463 503C386 506 367 491 356 427Q353 410 338 404Z" fill="url(#acetate)"/>
+        <use href="#lens" fill="url(#smoke)" stroke="#020409" stroke-width="4"/>
+        <path d="M350 379Q427 362 510 376" fill="none" stroke="#fff" opacity=".37" stroke-width="3"/>
+        <path d="M376 395Q405 372 508 389" fill="none" stroke="#b2bdd0" opacity=".45" stroke-width="2"/>
+        <path d="M352 389L363 388" stroke="#e6dcca" stroke-width="5"/>
+       </g>
+       <g id="round">
+        <circle r="89" fill="url(#glass)" stroke="url(#acetate)" stroke-width="14"/>
+        <path d="M-90 -12A91 91 0 0 1 62 -67" fill="none" stroke="#e0e4f5" opacity=".44" stroke-width="3"/>
+        <path d="M-70 -29Q-61 -54 -35 -65M-63 -24L-58 -34" fill="none" stroke="#ffffff" opacity=".59" stroke-width="6"/>
+        <path d="M24 78Q59 68 72 40" stroke="#fff" opacity=".35" stroke-width="2.5" fill="none"/>
+       </g>
+      </defs>
+      <g class="dark-pair" transform="rotate(1 561 430)">
+       <path d="M345 387L317 431L322 446L364 404M777 387L802 431L797 446L758 404" fill="#111217"/>
+       <use href="#rim"/><use href="#rim" transform="translate(1122 0) scale(-1 1)"/>
+       <g clip-path="url(#lenses)">
+        <path d="M360 455L429 362H466L394 460ZM411 465L482 369H491L420 465ZM604 451L669 364H706L637 457ZM657 456L722 369H730L665 456Z" fill="#d8efff" opacity=".1"/>
+        <path d="M357 421Q450 436 530 409M595 419Q663 434 775 404" fill="none" stroke="#91b2c7" opacity=".11" stroke-width="3"/>
+        <path class="glint" d="M220 507L302 355H405L323 507Z" fill="url(#glare)"/>
+       </g>
+      </g>
+      <g class="clear-pair">
+       <path d="M354 415L323 436M768 415L796 436M534 422Q561 397 588 422" stroke="#18151b" stroke-width="14" fill="none"/>
+       <path d="M539 413Q561 394 583 413" stroke="#a5968f" stroke-width="2" fill="none"/>
+       <use href="#round" x="449" y="430"/><use href="#round" x="673" y="430"/>
+       <path d="M349 414H361M761 414H773" stroke="#ead7af" stroke-width="5"/>
+      </g>
+     </svg>
+    </div>
+   </div>
+   <svg class="rays" viewBox="0 0 82 76" aria-hidden="true"><path pathLength="1" d="M9 29 Q11 20 16 5"/><path pathLength="1" d="M30 39 Q43 23 59 14"/><path pathLength="1" d="M44 60 Q58 55 75 57"/></svg>
+   <svg class="shine" aria-hidden="true" viewBox="0 0 75 84"><path d="M27 14Q30 41 54 46Q32 50 30 78Q24 50 5 48Q26 42 27 14Z M58 2Q59 14 70 17Q60 18 58 30Q56 20 47 18Q56 15 58 2Z"/></svg>
+   <svg class="heart" aria-hidden="true" viewBox="0 0 92 82">
+    <path class="cutout" d="M7 18H16V9H35V18H42V26H49V18H57V9H76V18H85V39H76V48H67V57H58V66H49V74H41V66H32V57H23V48H15V39H7Z"/>
+    <path fill="#ff4c4c" stroke="#30221f" stroke-width="4" stroke-linejoin="miter" d="M7 18H16V9H35V18H42V26H49V18H57V9H76V18H85V39H76V48H67V57H58V66H49V74H41V66H32V57H23V48H15V39H7Z"/>
+    <path fill="#da2638" stroke="none" d="M83 23V37H74V46H65V55H56V64H47V72H43V65L73 34V23Z"/>
+    <path fill="#fff6e2" stroke="none" d="M15 23H22V16H32V23H23V30H15Z"/>
+   </svg>
+   <button type="button" class="greet" aria-label="Say hi for a greeting in Sinhala, German or English">
+    <span class="invite" aria-hidden="true">
+     <span>Say hi!</span>
+     <svg class="chat" viewBox="0 0 112 100">
+      <path fill="#62d9f4" stroke="#fffef5" stroke-width="10" d="M34 76C2 65 0 24 34 14C60 6 90 12 99 34S95 75 69 79L38 92Z"/>
+      <g fill="#20261e" stroke="none"><circle cx="36" cy="44" r="5.7"/><circle cx="56" cy="44" r="5.7"/><circle cx="76" cy="44" r="5.7"/></g>
+     </svg>
+    </span>
+   </button>
+   <div class="hello" aria-live="polite" aria-atomic="true"></div>
+  </div>
+  <a class="scroll" href="#experience" aria-label="Scroll to experience"><span>Scroll</span><span class="trail"></span></a>
+  <button type="button" class="switch-glasses" aria-label="Change glasses" title="Change glasses" hidden>
+   <svg viewBox="0 0 32 20" aria-hidden="true"><path d="M2 10 5 2H8M30 10 27 2H24M13 11Q16 8 19 11"/><circle cx="7.5" cy="12" r="5.5"/><circle cx="24.5" cy="12" r="5.5"/></svg>
+   <span>Change glasses</span>
+  </button>
+  <span class="glasses-status" role="status"></span>
+  <button class="motion" type="button" aria-label="Pause animations" title="Pause animations" hidden>
+   <svg aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M6 5h4v14H6zM14 5h4v14h-4z"/><path class="play" d="M6 4 20 12 6 20Z"/></svg>
+  </button>
+ </section>
+ <section id="experience" class="light" aria-labelledby="experience-heading">
+  <div class="wrap section two">
+   <div class="career-intro"><div class="eyebrow">Experience</div>
+   <h2 id="experience-heading">Sales, retail<br>&amp; client support</h2>
+   <p class="lead">I started in sportswear sales at Konnect BPO, then moved into store operations at FOA Clothing. I now handle company registration, bookkeeping and client support at Simplebooks.</p>
+   <svg class="decal bubble" aria-hidden="true" viewBox="0 0 112 100"><path fill="#6fdbf6" d="M34 76C2 65 0 24 34 14C60 6 90 12 99 34S95 75 69 79L38 92Z" stroke="#fff" stroke-width="9"/><g fill="#1e241d" stroke="none"><circle cx="36" cy="44" r="5"/><circle cx="56" cy="44" r="5"/><circle cx="76" cy="44" r="5"/></g></svg>
+   </div>
+   <div class="roles employers">
+    <article aria-labelledby="konnect">
+     <div class="employer">
+      <h3 id="konnect">Konnect BPO</h3>
+      <img class="logo konnect" src="assets/konnect.webp" alt="" width="553" height="148">
+     </div>
+     <div class="role">Marketing Intern</div>
+     <ul>
+      <li>Made outbound sales calls in English and Sinhala to promote Under Armour and Skechers products.</li>
+      <li>Asked customers what they were looking for and helped them compare product features.</li>
+      <li>Replied to customer emails, handled after-sales enquiries and created support tickets for issues that needed follow-up.</li>
+     </ul>
+    </article>
+    <article aria-labelledby="foa">
+     <div class="employer">
+      <h3 id="foa">FOA Clothing</h3>
+      <img class="logo foa" src="assets/foa.png" alt="" width="710" height="186">
+     </div>
+     <div class="role">Inventory Control &amp; Support Associate</div>
+     <ul>
+      <li>Checked garments for quality and monitored product displays on the shop floor.</li>
+      <li>Counted and organised stock by style, size and colour so the sales team could check availability.</li>
+      <li>Processed customer payments and helped with day-to-day accounting.</li>
+     </ul>
+    </article>
+    <article aria-labelledby="simplebooks">
+     <div class="employer">
+      <h3 id="simplebooks">Simplebooks</h3><span class="current">Current</span>
+      <img class="logo simplebooks" src="assets/simplebooks.jpg" alt="" width="512" height="512">
+     </div>
+     <div class="role">Support Associate &amp; Registration Officer</div>
+     <ul>
+      <li>Guide clients through company registration, including signing and uploading documents.</li>
+      <li>Review client documents for accuracy and completeness as part of quality assurance.</li>
+      <li>Handle bookkeeping tasks and respond to client emails about registration and payments.</li>
+      <li>Provide after-sales support by investigating issues, explaining the next steps and following up with clients.</li>
+     </ul>
+    </article>
+   </div>
+  </div>
+ </section>
+ <section id="projects" class="light" aria-labelledby="projects-heading">
+  <div class="wrap section two project-layout">
+   <div class="project-copy">
+    <div class="eyebrow">GitHub project</div>
+    <h2 id="projects-heading">Arduino robotic arm</h2>
+    <p class="lead">I wrote an Arduino Uno sketch that uses two joysticks to control four servos. One joystick turns the base and lifts the shoulder. The other bends the elbow and opens or closes the gripper.</p>
+    <p class="lead">Try the four sliders or play the pick-and-place simulation. The hardware still needs testing.</p>
+    <div class="project-actions">
+     <a class="pill repo" href="https://github.com/abishek2-gif/Arduino-robotics-arm" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+     <button class="film" type="button" aria-haspopup="dialog" id="watch"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4Z" fill="currentColor" stroke="none"/></svg>Watch video <span>1:04</span></button>
+    </div>
+   </div>
+   <div class="arm-demo" aria-label="Robotic arm simulation" role="group">
+    <div class="stage">
+     <canvas id="arm" width="800" height="440" role="img" aria-label="Animated robotic arm with a two-finger gripper moving a block between two targets"></canvas>
+     <div class="stage-title"><span>Simulation</span><span id="phase">Home</span></div>
+    </div>
+    <div class="panel">
+     <div class="axes">
+      <label>Base <span>90°</span><input aria-label="Base angle" type="range" min="0" max="180" value="90"></label>
+      <label>Shoulder <span>90°</span><input aria-label="Shoulder angle" type="range" min="25" max="155" value="90"></label>
+      <label>Elbow <span>90°</span><input aria-label="Elbow angle" type="range" min="20" max="160" value="90"></label>
+      <label>Gripper <span>90°</span><input aria-label="Gripper angle" type="range" min="45" max="120" value="90"></label>
+     </div>
+     <div class="demo-actions">
+      <button class="pill primary" id="arm-play" type="button">Play demo</button>
+      <button class="reset" id="arm-reset" type="button">Reset</button>
+      <a class="sketch" target="_blank" rel="noopener noreferrer" href="https://github.com/abishek2-gif/Arduino-robotics-arm/blob/main/arduino/robotic_arm_joystick/robotic_arm_joystick.ino">Arduino code</a>
+     </div>
+    </div>
+   </div>
+  </div>
+  <dialog id="explainer" aria-labelledby="film-title">
+   <div class="film-header"><h3 id="film-title">Arduino robotic arm</h3><button id="film-close" type="button" aria-label="Close video" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div>
+   <video preload="none" controls playsinline width="1280" height="720" poster="assets/arm-poster.jpg" src="assets/robotic-arm.mp4">
+    <track label="English" kind="captions" srclang="en" src="assets/robotic-arm.vtt">
+   </video>
+   <p>Silent animation with on-screen explanations. <a href="assets/robotic-arm.mp4" download>Download video</a></p>
+  </dialog>
+ </section>
+ <section id="work" aria-labelledby="work-heading">
+  <div class="wrap section">
+   <div class="eyebrow">In practice</div>
+   <h2 id="work-heading">Work samples</h2>
+   <div class="tabs" role="tablist" aria-label="Choose a work sample">
+    <button id="client" role="tab" aria-selected="true" aria-controls="client-panel">Client email</button>
+    <button id="team" role="tab" aria-selected="false" aria-controls="team-panel" tabindex="-1">Internal note</button>
+    <button id="arduino" role="tab" aria-selected="false" aria-controls="arduino-panel" tabindex="-1">Arduino demo</button>
+   </div>
+   <div role="tabpanel" id="client-panel" class="sample two" aria-labelledby="client" tabindex="0">
+    <div class="brief">
+     <h3>Clarifying a quotation request</h3>
+     <p>A logistics company asks for a registration quote. I’d check which services to include and how the client wants the fees listed.</p>
+     <p class="caption">Sample client correspondence</p>
+    </div>
+    <article class="letter">
+     <h4><svg aria-hidden="true"><use href="#email"/></svg>Importer and exporter registration</h4>
+     <p>Hello,</p>
+     <p>Thank you for getting in touch. Could you confirm whether you need importer registration, exporter registration or both? If you need both, would you like us to show the fees separately in the quotation?</p>
+     <p>Best regards,<br>Theekshana</p>
+    </article>
+   </div>
+   <div role="tabpanel" id="team-panel" class="sample two" aria-labelledby="team" tabindex="0" hidden>
+    <div class="brief">
+     <h3>Following up on a missing invoice</h3>
+     <p>A client has paid but needs the invoice to access their remaining documents online. I’d give billing the details they need and take responsibility for the follow-up.</p>
+     <p class="caption">Sample internal correspondence</p>
+    </div>
+    <article class="letter">
+     <h4><svg aria-hidden="true"><use href="#email"/></svg>To the billing team</h4>
+     <p>Please check the payment and send a copy of the invoice to the registered email address. If anything is missing, let me know what you need.</p>
+     <p>Once you’ve sent it, I’ll check that the client can open the remaining documents.</p>
+     <p>Thanks,<br>Theekshana</p>
+    </article>
+   </div>
+   <div role="tabpanel" id="arduino-panel" class="sample two" aria-labelledby="arduino" tabindex="0" hidden>
+    <div class="brief">
+     <h3>Reading a dial with Arduino</h3>
+     <p>A 10-bit analogue input gives a number between 0 and 1,023. A percentage is easier to read on a small display. Move the slider to see how the input changes the result.</p>
+     <p class="caption">Interactive simulation</p>
+    </div>
+    <div class="instrument">
+     <div class="gauge"><svg viewBox="0 0 220 120" aria-hidden="true"><path d="M10 110A100 100 0 0 1 210 110" pathLength="100"/><path id="arc" d="M10 110A100 100 0 0 1 210 110" pathLength="100" stroke-dasharray="50 100"/></svg>
+     <output id="reading" for="dial">50%</output></div>
+     <div class="input-label"><label for="dial">Analogue input</label><span id="raw">512</span></div>
+     <input id="dial" type="range" min="0" max="1023" value="512">
+     <div class="ends"><span>0</span><span>1,023</span></div>
+     <p id="formula">512 ÷ 1,023 × 100 ≈ 50%</p>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section id="education" class="light" aria-labelledby="education-heading">
+  <div class="wrap section two">
+   <div><div class="eyebrow">Education</div>
+   <h2 id="education-heading">Study &amp; training</h2>
+   <svg class="decal bolt" aria-hidden="true" viewBox="0 0 88 100"><path fill="#ffcc1a" stroke="white" stroke-width="8" d="M41 8H76L51 40H71L19 93L33 55H11Z"/></svg>
+   </div>
+   <div class="roles">
+    <article><div class="role">Technical coursework</div><h3>Microcontrollers and robotics</h3><p>I completed a course in microcontrollers and robotics. My Arduino practice included reading buttons and sensors and displaying values on an LCD.</p></article>
+    <article><div class="role">Goethe-Institut</div><h3>German A1</h3><p>I’m learning German, starting with introductions, asking for information and choosing between formal and informal speech.</p></article>
+    <article><div class="role">GCE Advanced Level</div><h3>Technology stream</h3><p>I studied Engineering Technology, Science for Technology and Information and Communication Technology (ICT).</p></article>
+   </div>
+  </div>
+ </section>
+</main>
+<footer id="contact">
+ <div class="wrap">
+  <div class="closing"><h2>Let’s connect</h2>
+   <div class="contact-actions">
+    <a class="pill primary" href="https://lk.linkedin.com/in/theekshana-abishek-33ab72390" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#in"/></svg>LinkedIn</a>
+    <a class="pill" href="https://github.com/abishek2-gif" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="pill" href="assets/Theekshana-Abishek-Portfolio.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Download PDF</a>
+   </div>
+  </div>
+  <div class="bottom"><span>Theekshana Abishek</span><a href="#overview">Back to top</a></div>
+ </div>
+</footer>
+</body>
+</html>
